@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "钢结构工程深化设计服务采购商机"
+display_name_en: "Steel Structure Detailing Design Procurement Assistant"
+short_description: "筛选钢结构深化设计服务采购线索并核验原文依据"
+description: "查询钢结构深化设计、施工图深化和加工详图等明确服务采购线索，区分独立设计委托与钢结构施工/加工包内工作，并按公告原文整理。"
+default_prompt: "使用 $steel-structure-detailing-design-procurement 查询钢结构工程深化设计服务采购商机，默认近30天第1页，区分独立设计委托与工程包内深化工作，并附原文依据。"
+examples_zh:
+  - "查询近30天全国钢结构工程深化设计服务采购意向和招标公告，先展示第1页，并列出匹配依据及原文链接。"
+  - "核验这份钢结构加工详图深化设计采购公告，整理委托范围、成果深度、交付节点、验收和费用口径；未披露项按原文标注。"
+  - "分析某地区近6个月钢结构深化设计服务采购样本，区分独立设计委托与钢结构工程包内工作，并说明样本限制。"
+examples_en:
+  - "Find procurement intentions and tender notices for steel structure detailing services nationwide from the past 30 days, starting with page one and listing evidence and source links."
+  - "Review this steel fabrication-detailing procurement notice and summarize the commissioned scope, deliverables, milestones, acceptance, and fee basis as disclosed."
+  - "Analyze a six-month regional sample of steel structure detailing procurement, distinguishing standalone design commissions from work bundled into construction contracts and stating sample limits."
+interface:
+  display_name: "钢结构工程深化设计服务采购商机"
+  short_description: "筛选钢结构深化设计服务采购线索并核验原文依据"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $steel-structure-detailing-design-procurement 查询钢结构工程深化设计服务采购商机，默认近30天第1页，区分独立设计委托与工程包内深化工作，并附原文依据。"
